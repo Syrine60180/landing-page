@@ -1,0 +1,199 @@
+/* =====================
+   FONTS & RESET
+===================== */
+@import url("https://fonts.googleapis.com/css2?family=Lora:wght@400;700&family=Roboto:wght@300;400;700&display=swap");
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Lora', serif;
+  font-size: 18px;
+  color: #333;
+  background-color: #fafafa;
+}
+
+h1, h2, h3 {
+  font-family: 'Roboto', sans-serif;
+  font-weight: bold;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =====================
+   CONTAINER
+===================== */
+.container {
+  width: 900px;
+  margin: 0 auto;
+}
+
+/* =====================
+   BANNER
+===================== */
+.banner {
+  position: relative;
+  background-image: url("Image/bannerr.avif");
+  background-size: cover;
+  background-position: center;
+  height: 500px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+}
+
+.banner-content {
+  position: relative;
+  z-index: 2;
+}
+
+.banner h1 {
+  font-size: 64px;
+  color: #fff;
+  letter-spacing: 8px;
+  margin-bottom: 12px;
+}
+
+.banner h2 {
+  font-size: 20px;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.85);
+  margin-bottom: 32px;
+}
+
+/* =====================
+   BUTTON
+===================== */
+.btn-blue {
+  display: inline-block;
+  background-color: #1a1a2e;
+  color: #fff;
+  padding: 14px 36px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  border: 2px solid #fff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.btn-blue:hover {
+  background-color: #fff;
+  color: #1a1a2e;
+}
+
+/* =====================
+   SECTIONS
+===================== */
+.section {
+  padding: 60px 0;
+  border-bottom: 1px solid #e8e8e8;
+}
+
+.section:last-child {
+  border-bottom: none;
+}
+
+.section h2 {
+  font-size: 22px;
+  letter-spacing: 4px;
+  margin-bottom: 20px;
+  color: #1a1a2e;
+}
+
+.section p {
+  font-size: 16px;
+  line-height: 1.8;
+  color: #555;
+  max-width: 700px;
+}
+
+/* =====================
+   CARDS
+===================== */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin-top: 32px;
+}
+
+.card {
+  flex: 1;
+  min-width: 200px;
+  background-color: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  display: block;
+}
+
+.card h3 {
+  font-size: 15px;
+  font-weight: 400;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  text-align: center;
+  padding: 16px;
+  color: #1a1a2e;
+}
+
+/* =====================
+   TYPEFORM
+===================== */
+.typeform-wrapper {
+  margin-top: 32px;
+  background: #fff;
+  border-radius: 4px;
+  overflow: hidden;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  min-height: 480px;
+}
+
+/* =====================
+   FOOTER
+===================== */
+.footer {
+  background-color: #1a1a2e;
+  color: rgba(255, 255, 255, 0.6);
+  text-align: center;
+  padding: 28px;
+  font-family: 'Roboto', sans-serif;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* =====================
+   RESPONSIVE
+===================== */
+@media (max-width: 940px) {
+  .container { width: 90%; }
+  .banner h1 { font-size: 44px; }
+  .cards { flex-direction: column; }
+  .card { min-width: auto; }
+}
